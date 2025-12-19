@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="C:\Users\ayrie\.nuget\packages\zrxpty.libary\1.6.1\contentFiles\cs\net8.0\any\Mainqwe.cs" />
+    <None Remove="C:\Users\ayrie\.nuget\packages\zrxpty.libary\1.6.1\contentFiles\cs\net8.0\any\MVVM\AdministratorPanelViewModel.cs" />
+    <None Remove="C:\Users\ayrie\.nuget\packages\zrxpty.libary\1.6.1\contentFiles\cs\net8.0\any\MVVM\MainViewModel.cs" />
+    <None Remove="C:\Users\ayrie\.nuget\packages\zrxpty.libary\1.6.1\contentFiles\cs\net8.0\any\OtherForm.cs" />
+    <None Remove="C:\Users\ayrie\.nuget\packages\zrxpty.libary\1.6.1\contentFiles\cs\net8.0\any\Readme.cs" />
+    <None Remove="C:\Users\ayrie\.nuget\packages\zrxpty.libary\1.6.1\contentFiles\cs\net8.0\any\Services\Captchaqwe.cs" />
+    <None Remove="C:\Users\ayrie\.nuget\packages\zrxpty.libary\1.6.1\contentFiles\cs\net8.0\any\Services\DbServiceqwe.cs" />
+    <None Remove="C:\Users\ayrie\.nuget\packages\zrxpty.libary\1.6.1\contentFiles\cs\net8.0\any\Services\RelayCommandqwe.cs" />
+    <None Remove="C:\Users\ayrie\.nuget\packages\zrxpty.libary\1.6.1\contentFiles\cs\net8.0\any\XAMLL\AdminPanelWindow.cs" />
+    <None Remove="C:\Users\ayrie\.nuget\packages\zrxpty.libary\1.6.1\contentFiles\cs\net8.0\any\XAMLL\MainWindow.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.0-preview1.25257.1" />
+    <PackageReference Include="zrxpty.Libary" Version="1.6.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Models\" />
+  </ItemGroup>
+
+</Project>
